@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.opendb
+*.db
+*.ipch
+*.tlog
+*.lastbuildstate
+*.log
+*.tmp
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.ncb
+*.pch
+*.sbr
+*.bsc
+*.vcxproj.user
+*.vcxproj.filters
+*.filters
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Build outputs
+*.exe
+*.dll
